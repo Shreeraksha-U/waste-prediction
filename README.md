@@ -13,7 +13,7 @@ Forecasts waste generated per city/area so municipalities can see hotspots and p
 
 ## Run
 ```bash
-pip install -r requirements.txt
+pip install -r requirement.txt
 python Script/train.py --data data/waste.csv
 streamlit run UI/app.py
 ```
